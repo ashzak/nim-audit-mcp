@@ -1,0 +1,37 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nim-audit-mcp"
+version = "0.1.0"
+description = "MCP server for NVIDIA NIM container auditing"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.11"
+authors = [
+    { name = "Ash S.", email = "ashzak@gmail.com" }
+]
+keywords = ["nvidia", "nim", "mcp", "model-context-protocol", "audit", "claude"]
+classifiers = [
+    "Development Status :: 3 - Alpha",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+]
+dependencies = [
+    "nim-audit-agent>=0.1.0",
+    "mcp>=1.0.0",
+]
+
+[project.scripts]
+nim-audit-mcp = "nim_audit_mcp:main"
+
+[project.urls]
+Homepage = "https://github.com/ashzak/nim-audit-mcp"
+Repository = "https://github.com/ashzak/nim-audit-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nim_audit_mcp"]
