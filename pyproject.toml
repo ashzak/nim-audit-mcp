@@ -22,8 +22,9 @@ classifiers = [
     "Programming Language :: Python :: 3.12",
 ]
 dependencies = [
-    "nim-audit-agent>=0.1.0",
+    "nim-audit>=0.1.0",
     "mcp>=1.0.0",
+    "pydantic>=2.0.0",
 ]
 
 [project.scripts]

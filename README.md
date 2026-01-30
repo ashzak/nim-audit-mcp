@@ -7,7 +7,19 @@ MCP (Model Context Protocol) server for NVIDIA NIM container auditing. Enables A
 - **11 audit tools** exposed via MCP
 - **Risk assessment** with severity scoring
 - **Claude Desktop** integration ready
+- **Self-contained** - minimal dependencies (nim-audit + mcp)
 - **Zero configuration** - just install and use
+
+## Dependencies
+
+```
+nim-audit-mcp
+├── nim-audit    # Core NIM auditing library
+├── mcp          # Model Context Protocol SDK
+└── pydantic     # Data validation
+```
+
+That's it! No heavyweight frameworks or agents required.
 
 ## Installation
 
